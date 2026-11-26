@@ -1,7 +1,7 @@
 {
   "name": "@interchain-ui/vue-codemod",
   "private": true,
-  "version": "0.0.0",
+  "version": "0.0.1",
   "description": "Codemod for interchain-ui vue",
   "author": "yyyyaaa <phatghaa@gmail.com>",
   "homepage": "https://github.com/hyperweb-io/interchain-ui/tree/main/packages/vue-codemod#readme",

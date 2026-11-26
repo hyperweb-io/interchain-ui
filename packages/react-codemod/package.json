@@ -1,7 +1,7 @@
 {
   "name": "@interchain-ui/react-codemod",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "> TODO: description",
   "author": "yyyyaaa <phatghaa@gmail.com>",
   "homepage": "https://github.com/hyperweb-io/interchain-ui/tree/main/packages/react-codemod#readme",
@@ -33,15 +33,15 @@
     "prepare": "parcel build"
   },
   "dependencies": {
+    "@babel/generator": "^7.x",
+    "@babel/parser": "^7.x",
+    "@babel/plugin-syntax-typescript": "^7.x",
+    "@babel/traverse": "^7.x",
+    "@babel/types": "^7.x",
     "ast-types": "^0.14.2",
     "lodash": "^4.17.21",
     "lodash-es": "^4.17.21",
-    "recast": "^0.23.9",
-    "@babel/parser": "^7.x",
-    "@babel/traverse": "^7.x",
-    "@babel/generator": "^7.x",
-    "@babel/types": "^7.x",
-    "@babel/plugin-syntax-typescript": "^7.x"
+    "recast": "^0.23.9"
   },
   "devDependencies": {
     "@parcel/config-default": "^2.13.3",
